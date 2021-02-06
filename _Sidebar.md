@@ -3,7 +3,7 @@
     <ul>
       <li>
 
-        ![todo}(#/wiki/todo)
+        [todo](#/wiki/todo)
 
       </li>
       <li>Sub-page two</li>
